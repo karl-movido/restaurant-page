@@ -8,7 +8,7 @@ export const menuItems = [
     name: "Brotherhood Bruschetta",
     description:
       "Toasted Italian bread topped with fresh tomatoes, basil, olive oil, and creamy mozzarella.",
-    price: 180,
+    price: "180 f",
     category: "Starters",
     image: bruschetta,
   },
@@ -16,7 +16,7 @@ export const menuItems = [
     name: "Ezio's Margherita",
     description:
       "A classic wood-fired pizza with rich tomato sauce, fresh mozzarella, basil, and olive oil.",
-    price: 320,
+    price: "320 f",
     category: "Main Course",
     image: margherita,
   },
@@ -24,7 +24,7 @@ export const menuItems = [
     name: "Altaïr's Lasagna",
     description:
       "Layers of tender pasta, slow-cooked beef ragù, creamy béchamel, and melted cheese.",
-    price: 350,
+    price: "350 f",
     category: "Main Course",
     image: lasagna,
   },
@@ -32,7 +32,7 @@ export const menuItems = [
     name: "Connor's Carbonara",
     description:
       "Traditional spaghetti tossed in a rich egg and cheese sauce with crispy bacon and black pepper.",
-    price: 290,
+    price: "290 f",
     category: "Main Course",
     image: carbonara,
   },

@@ -1,0 +1,279 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0c0e;
+    color: #2b1e17;
+    font-family: 'Cinzel', 'Georgia', serif;
+    min-height: 100vh;
+}
+
+main {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1.25rem 0;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 20;
+}
+
+nav.pill-nav {
+    display: flex;
+    gap: 2rem;
+    padding: 0.6rem 2rem;
+}
+
+.nav-btn {
+    position: relative;
+    background: none;
+    border: none;
+    font-family: 'Cinzel';  
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #3b2c23;
+    transition: 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.nav-btn::after {
+    content: "";
+    bottom: 0;
+    left: 0;
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    background: #a91d22;
+    box-shadow: 0 0 12px rgba(229, 57, 53, 0.7);
+    transform: scaleX(0);
+    transform-origin: center;
+    transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.nav-btn:hover::after,
+.nav-btn.active::after {
+    transform: scaleX(1);
+}
+
+.nav-btn:hover,
+.nav-btn.active {
+    text-shadow: 0 0 20px rgba(176, 34, 34, 0.9);
+    color: #dad7d7;
+}
+
+#content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 6rem 4rem 3rem 4rem;
+    position: relative;
+    overflow: hidden;
+}
+
+#content::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle,rgba(12, 34, 43, 0.45) 0%, rgba(0, 0, 0, 0.8) 100%),  url('./assets/images/florence.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    filter: blur(2px);
+    transform: scale(1.05);
+    z-index: -1;
+}
+
+.btn {
+    font-family: 'Cinzel', sans-serif;
+    padding: 0.8rem 2rem;
+    border-radius: 8px;
+    color: #dad7d7;
+    font-weight: 700;
+    border: 1px solid #fde68a50;
+    transition:0.3s cubic-bezier(0.075, 0.82, 0.165, 1);
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: #881519;
+}
+
+.btn-secondary {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.btn:hover {
+    filter: brightness(1.2);
+    transform: scale(1.05);
+}
+
+.page-wrapper {
+    width: 100%;
+    margin: auto;
+}
+
+.home-page {
+    max-width: 540px;
+}
+
+.page-wrapper .page-heading {
+    text-align: center;
+    color: #dad7d7;
+    text-shadow: 0 2px 10px rgba(0 , 0, 0, 0.4);
+    font-size: 3.4rem;
+    line-height: 1.1;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.home-page .tagline {
+    color: #E9C349;
+    text-shadow: 0 2px 10px rgba(0 , 0, 0, 0.4);
+    text-align: center;
+    font-style: italic;
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+}
+
+.page-wrapper .page-description {
+    font-family: 'Lato', serif;
+    text-shadow: 0 2px 10px rgba(0 , 0, 0, 0.4);
+    color: #dad7d7;
+    text-align: center;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    margin-bottom: 1rem;
+}
+
+.home-page .cta-group {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.menu-page {
+    max-width: 1200px;
+}
+
+.menu-page .page-description {
+    font-family: 'Cinzel', serif;
+    color: #E9C349;
+}
+
+.menu-page .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+}
+
+.menu-page .food-card {
+    background: linear-gradient(to bottom, transparent, rgba(28, 23, 32, 0.85) 100%) ;
+    border: 1px solid #fde68a50;
+    border-radius: 8px;
+    box-shadow: 0px 6px 12px rgba(0, 0, 0, 0.35);
+    overflow: hidden;
+    transition: 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.menu-page .food-card:hover {
+    transform: translateY(-2px);
+    border-color: #fde68ab5;
+}
+
+.menu-page .food-card:hover .food-title {
+    color: #E9C349;
+}
+
+.menu-page .img-wrap {
+    height: 250px;
+    position: relative;
+}
+
+.menu-page .img-wrap img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+.menu-page .img-wrap::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, transparent 40%, rgba(0, 0, 0, 0.7) 100%);
+    pointer-events: none;
+}
+
+.menu-page .category-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 2px 12px;
+    border: 1px solid #fde68a50;
+    border-radius: 8px;
+    color: #E9C349;
+}
+
+.menu-page .price-badge {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background-color: #881519;
+    color: #dad7d7;
+    font-size: 18px;
+    padding: 2px 12px;
+    border: 1px solid #fde68a50;
+    border-radius: 8px;
+}
+
+.menu-page .info-wrap {
+    padding: 12px;
+}
+
+.menu-page .food-title {
+    color: #dad7d7;
+    transition: 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.menu-page .food-desc {
+    font-family: 'Lato', sans-serif;
+    color: #afacac;
+    line-height: 1.4;
+}
+
+.about-page {
+    max-width: 620px;
+    text-align: center;
+}
+
+.about-page .footer-text {
+    color: #E9C349;
+    font-style: italic;
+    font-size: 1.2rem;
+    background: rgba(0, 0, 0, 0.3);
+    padding: 1.4rem 0;
+    border-top: 1px solid #fde68a50;
+    border-bottom: 1px solid #fde68a50;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 0 40px rgba(195, 154, 32, 0.4);
+}
+
+.about-page .btn-secondary {
+    display: block;
+    margin: auto;
+}

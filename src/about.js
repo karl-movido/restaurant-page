@@ -2,16 +2,22 @@ import { createPageHeader } from './pageHeader.js';
 import { headerContent } from './data.js';
 
 export function loadAbout() {
-    const page = document.createElement('div');
+    const wrapper = document.createElement('div');
+    wrapper.classList.add('page-wrapper', 'about-page');
 
     const header = createPageHeader(headerContent.about.title, headerContent.about.description);
 
-    const footer = document.createElement('span');
+    const footer = document.createElement('p');
     footer.classList.add('footer-text');
-    footer.textContent = 'We work in the dark to serve the light. We are Assassins.';
+    footer.textContent = '"We work in the dark to serve the light. We are Assassins."';
 
-    page.appendChild(header);
-    page.appendChild(footer);
+    const githubBtn = document.createElement('button');
+    githubBtn.classList.add('btn', 'btn-secondary');
+    githubBtn.textContent = 'GitHub Source Code';
 
-    return page;
+    wrapper.appendChild(header);
+    wrapper.appendChild(footer);
+    wrapper.appendChild(githubBtn);
+
+    return wrapper;
 }

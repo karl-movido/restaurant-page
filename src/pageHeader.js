@@ -7,7 +7,7 @@ export function createPageHeader(title, description) {
     heading.textContent = title;
 
     const desc = document.createElement('p');
-    desc.classList.add('page-desc');
+    desc.classList.add('page-description');
     desc.textContent = description;
 
     header.appendChild(heading);

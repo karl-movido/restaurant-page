@@ -24,21 +24,29 @@ function createMenuCard(item) {
     imageContainer.appendChild(category);
     imageContainer.appendChild(price);
 
+    const infoWrap = document.createElement('div');
+    infoWrap.classList.add('info-wrap');
+
     const title = document.createElement('h2');
+    title.classList.add('food-title');
     title.textContent = item.name;
 
     const description = document.createElement('p');
+    description.classList.add('food-desc');
     description.textContent = item.description;
 
+    infoWrap.appendChild(title);
+    infoWrap.appendChild(description);
+
     card.appendChild(imageContainer);
-    card.appendChild(title);
-    card.appendChild(description);
+    card.appendChild(infoWrap);
 
     return card;
 }
 
 export function loadMenu() {
-    const page = document.createElement('div');
+    const wrapper = document.createElement('div');
+    wrapper.classList.add('page-wrapper', 'menu-page');
 
     const pageHeader = createPageHeader(headerContent.menu.title, headerContent.menu.description);
 
@@ -50,8 +58,8 @@ export function loadMenu() {
         menuGrid.appendChild(card);
     })
 
-    page.appendChild(pageHeader);
-    page.appendChild(menuGrid);
+    wrapper.appendChild(pageHeader);
+    wrapper.appendChild(menuGrid);
 
-    return page;
+    return wrapper;
 }
