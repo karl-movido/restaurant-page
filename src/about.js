@@ -14,6 +14,9 @@ export function loadAbout() {
     const githubBtn = document.createElement('button');
     githubBtn.classList.add('btn', 'btn-secondary');
     githubBtn.textContent = 'GitHub Source Code';
+    githubBtn.addEventListener('click', () => {
+        window.open('https://github.com/karl-movido/restaurant-page', '_blank');
+    });
 
     wrapper.appendChild(header);
     wrapper.appendChild(footer);
